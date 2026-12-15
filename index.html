@@ -1,55 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PDF to Excel — clean tables, checks included</title>
-<meta name="description" content="PDF tables converted into a structured Excel workbook, with row-count reconciliation and a notes tab for every ambiguity.">
+<title>Catálogo em PDF → planilha pesquisável | Data Studio</title>
+<meta name="description" content="Converto catálogo, tabela de preços ou lista de peças em PDF para planilha Excel pesquisável por código, descrição e aplicação. A primeira seção sai antes do pagamento.">
 <style>
   :root{
     --navy:#182238; --navy2:#212f4c; --amber:#f2a93b;
-    --white:#f5f7fa; --grey:#96a5be; --line:rgba(150,165,190,.25);
+    --white:#f5f7fa; --grey:#96a5be; --line:rgba(150,165,190,.25); --green:#3ec98a;
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--navy);color:var(--white);
        font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
   a{color:var(--amber);text-decoration:none}
   a:hover{text-decoration:underline}
-  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-  header{border-bottom:3px solid var(--amber);padding:28px 0}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header{border-bottom:3px solid var(--amber);padding:22px 0}
   header .wrap{display:flex;align-items:center;gap:14px;justify-content:space-between}
   .brand{display:flex;align-items:center;gap:12px}
-  .brand img{width:44px;height:44px;border-radius:10px}
-  .brand b{font-size:18px;letter-spacing:.2px}
-  .brand span{color:var(--grey);font-size:13px;display:block;font-weight:400}
-  .cta{background:var(--amber);color:#182238;padding:10px 18px;border-radius:8px;
-       font-weight:700;font-size:14px}
-  h1{font-size:40px;line-height:1.15;margin:56px 0 12px}
+  .brand img{width:42px;height:42px;border-radius:10px}
+  .brand b{font-size:17px;letter-spacing:.2px}
+  .brand span{color:var(--grey);font-size:12px;display:block;font-weight:400}
+  .cta{background:var(--amber);color:#182238;padding:11px 20px;border-radius:8px;
+       font-weight:700;font-size:14px;white-space:nowrap}
+  h1{font-size:38px;line-height:1.15;margin:44px 0 14px}
   h1 em{color:var(--amber);font-style:normal}
-  .lead{color:var(--grey);font-size:19px;max-width:640px;margin:0 0 32px}
-  .hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
-  .hero img{width:100%;border-radius:14px;border:1px solid var(--line)}
-  section{padding:44px 0;border-top:1px solid var(--line)}
-  h2{font-size:24px;margin:0 0 18px}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .lead{color:var(--grey);font-size:19px;max-width:680px;margin:0 0 26px}
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;margin-top:8px}
+  .hero img{width:100%;border-radius:12px;border:1px solid var(--line)}
+  .caption{color:var(--grey);font-size:12px;margin-top:8px}
+  .band{background:var(--navy2);border:1px solid var(--line);border-radius:12px;
+        padding:16px 20px;margin:34px 0 10px;display:flex;gap:14px;align-items:flex-start}
+  .band b{color:var(--green)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-size:23px;margin:0 0 16px}
+  h3{font-size:16px;margin:0 0 8px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
   .card{background:var(--navy2);border:1px solid var(--line);border-radius:12px;padding:18px}
-  .card h3{margin:0 0 8px;font-size:16px}
   .card p{margin:0;color:var(--grey);font-size:14px}
   table{width:100%;border-collapse:collapse;font-size:15px}
-  th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left}
-  th{color:var(--grey);font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
-  .price{font-size:22px;font-weight:700;color:var(--amber)}
+  th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--grey);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+  .price{font-size:18px;font-weight:700;color:var(--amber);white-space:nowrap}
+  .note{background:var(--navy2);border-left:3px solid var(--amber);padding:14px 18px;
+        border-radius:8px;color:var(--grey);font-size:14px}
   ul.checks{list-style:none;padding:0;margin:0}
   ul.checks li{padding:7px 0 7px 26px;position:relative;color:var(--grey)}
   ul.checks li:before{content:"✓";position:absolute;left:0;color:var(--amber);font-weight:700}
-  .note{background:var(--navy2);border-left:3px solid var(--amber);padding:14px 18px;
-        border-radius:8px;color:var(--grey);font-size:14px}
-  footer{padding:36px 0;border-top:1px solid var(--line);color:var(--grey);font-size:13px}
-  code{background:rgba(150,165,190,.15);padding:2px 6px;border-radius:4px;font-size:13px}
+  ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+  ol.steps li{counter-increment:s;padding:0 0 18px 46px;position:relative;color:var(--grey)}
+  ol.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;
+        border-radius:50%;background:var(--amber);color:#182238;font-weight:700;
+        display:flex;align-items:center;justify-content:center;font-size:14px}
+  ol.steps b{color:var(--white)}
+  details{border-bottom:1px solid var(--line);padding:12px 0}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--grey);font-size:14px;margin:10px 0 0}
+  footer{padding:34px 0;border-top:1px solid var(--line);color:var(--grey);font-size:13px}
+  .en{border-top:3px double var(--line)}
+  .tag{display:inline-block;background:rgba(242,169,59,.14);color:var(--amber);
+       font-size:12px;padding:3px 9px;border-radius:20px;margin-bottom:12px;font-weight:700}
   @media(max-width:760px){
     .hero{grid-template-columns:1fr}
-    .grid{grid-template-columns:1fr}
-    h1{font-size:30px}
+    .grid,.grid.two{grid-template-columns:1fr}
+    h1{font-size:29px}
+    .band{flex-direction:column}
   }
 </style>
 </head>
@@ -58,10 +75,10 @@
 <header>
   <div class="wrap">
     <div class="brand">
-      <img src="brand-pdf-xlsx-1000.png" alt="PDF to Excel">
-      <div><b>Data Studio</b><span>PDF → Excel conversion</span></div>
+      <img src="brand-pdf-xlsx-1000.png" alt="Data Studio">
+      <div><b>Data Studio</b><span>PDF → planilha pesquisável</span></div>
     </div>
-    <a class="cta" href="mailto:ricksanchezsanchez779@gmail.com?subject=PDF%20to%20Excel%20-%20quote">Get a quote</a>
+    <a class="cta" href="mailto:ricksanchezsanchez779@gmail.com?subject=Quero%20a%20primeira%20secao%20grátis&body=Segue%20o%20PDF%20(ou%20o%20link).%20Quero%20conferir%20o%20formato%20antes%20de%20pagar.">Pedir a 1ª seção grátis</a>
   </div>
 </header>
 
@@ -69,92 +86,149 @@
 
   <div class="hero">
     <div>
-      <h1>Your PDF tables, turned into a workbook you can <em>actually use</em>.</h1>
-      <p class="lead">Not a screenshot. Not a copy-paste mess. A structured Excel file with real
-        numbers, one sheet per page, a row-count check and a notes tab for every value I had to interpret.</p>
+      <span class="tag">Entrego antes de você pagar</span>
+      <h1>Seu catálogo em PDF virou uma planilha que <em>dá para pesquisar</em>.</h1>
+      <p class="lead">Código, descrição, aplicação e página — cada item em uma linha, com filtro pronto.
+        Serve para catálogo de peças, tabela de preços, lista de produtos e qualquer PDF grande que hoje
+        só se lê rolando a tela.</p>
     </div>
-    <img src="brand-banner-1280x769.png" alt="PDF document converted into a spreadsheet">
+    <div>
+      <img src="proof-format.png" alt="Exemplo de planilha gerada a partir de um catálogo em PDF">
+      <div class="caption">Formato real de entrega (dados fictícios de exemplo): aba <b>Data</b>, aba <b>Checks</b> e aba <b>Notes</b>.</div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div><b>Sem risco:</b> eu converto a primeira seção e mando pronta. Você confere linha por linha
+      contra o PDF e só paga se aprovar. Se não servir, não me deve nada.</div>
   </div>
 
   <section>
-    <h2>What you receive</h2>
+    <h2>O que você recebe</h2>
     <div class="grid">
       <div class="card">
-        <h3>Data sheet</h3>
-        <p>One sheet per source page (or a single continuous sheet). Original column order and headings preserved.</p>
+        <h3>Aba Data</h3>
+        <p>Uma linha por item, com código, descrição, aplicação e a página de origem. Filtro e painel
+          congelado já configurados.</p>
       </div>
       <div class="card">
-        <h3>Checks sheet</h3>
-        <p>Rows found in the PDF versus rows in Excel, duplicate keys, blank cells — each with an OK / REVIEW status.</p>
+        <h3>Aba Checks</h3>
+        <p>Quantos itens existem no PDF, quantos entraram na planilha, códigos duplicados e células
+          vazias — cada um com OK ou REVISAR.</p>
       </div>
       <div class="card">
-        <h3>Notes sheet</h3>
-        <p>Every assumption, and every ambiguous value flagged, instead of silently guessed.</p>
+        <h3>Aba Notes</h3>
+        <p>O que foi interpretado e onde. Nada é "chutado" em silêncio: o que é ambíguo aparece
+          marcado para você decidir.</p>
       </div>
     </div>
   </section>
 
   <section>
-    <h2>Pricing</h2>
+    <h2>Preços</h2>
+    <p class="lead" style="font-size:15px;margin-bottom:14px">
+      Você paga por seção (não por hora). Preço fechado antes de começar, sem surpresa no fim.</p>
     <table>
       <thead>
-        <tr><th>Package</th><th>Text pages</th><th>Scanned pages</th><th>Delivery</th><th>Price</th></tr>
+        <tr><th>Pacote</th><th>Páginas de texto</th><th>Páginas digitalizadas</th><th>Prazo</th><th>Brasil</th><th>USD</th><th>EUR</th></tr>
       </thead>
       <tbody>
-        <tr><td>Starter test</td><td>1–3 text pages</td><td>—</td><td>24 hours</td><td class="price">$10</td></tr>
-        <tr><td>Basic</td><td>up to 10</td><td>up to 5</td><td>2 days</td><td class="price">$20</td></tr>
-        <tr><td>Standard</td><td>up to 40</td><td>up to 20</td><td>2 days</td><td class="price">$45</td></tr>
-        <tr><td>Premium</td><td>up to 100</td><td>up to 60</td><td>3 days</td><td class="price">$90</td></tr>
+        <tr><td>Seção de teste</td><td>até 5</td><td>—</td><td>24 h</td><td class="price">R$ 55</td><td class="price">$10</td><td class="price">€9</td></tr>
+        <tr><td>Básico</td><td>até 15</td><td>até 5</td><td>2 dias</td><td class="price">R$ 120</td><td class="price">$20</td><td class="price">€19</td></tr>
+        <tr><td>Padrão</td><td>até 40</td><td>até 20</td><td>2 dias</td><td class="price">R$ 245</td><td class="price">$45</td><td class="price">€42</td></tr>
+        <tr><td>Completo</td><td>até 100</td><td>até 60</td><td>3 dias</td><td class="price">R$ 490</td><td class="price">$90</td><td class="price">€85</td></tr>
       </tbody>
     </table>
-    <p class="note">Above the package: <b>$1.50 per text page</b> or <b>$3.00 per scanned page</b>,
-      agreed in writing before I start. Nothing is charged without your approval.
-      The <b>$10 Starter test</b> is credited back if you then order Basic or above.</p>
-  </section>
-
-  <section id="precos-br" lang="pt-BR">
-    <h2>Preços no Brasil (R$)</h2>
-    <table>
-      <thead>
-        <tr><th>Pacote</th><th>Páginas de texto</th><th>Digitalizadas</th><th>Prazo</th><th>Preço</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Teste</td><td>até 5</td><td>—</td><td>24 horas</td><td class="price">R$ 55</td></tr>
-        <tr><td>Básico</td><td>até 15</td><td>até 5</td><td>2 dias</td><td class="price">R$ 120</td></tr>
-        <tr><td>Padrão</td><td>até 40</td><td>até 20</td><td>2 dias</td><td class="price">R$ 245</td></tr>
-      </tbody>
-    </table>
-    <p class="note">Acima do pacote: <b>R$ 8 por página de texto</b> ou <b>R$ 16 por página digitalizada</b>,
-      combinado antes de começar. Pagamento por <b>Pix</b>, sem taxa.
-      A <b>primeira página é grátis</b> para você conferir o formato antes de pagar.</p>
+    <p class="note">Acima do pacote: <b>R$ 8</b> / <b>$1,50</b> / <b>€1,40</b> por página de texto —
+      combinado por escrito antes. No Brasil o pagamento é por <b>Pix</b>; fora do Brasil, combino o meio
+      (transferência internacional) antes de começar. <b>Nada é cobrado antes da sua aprovação.</b></p>
   </section>
 
   <section>
-    <h2>How I keep it honest</h2>
-    <ul class="checks">
-      <li>I convert <b>one page first</b> and send it back, free, so you approve the format before paying.</li>
-      <li>Text-based PDFs are parsed directly from the file — values stay exact.</li>
-      <li>Tables without visible gridlines are detected by header anchor and column alignment.</li>
-      <li>Scanned pages go through OCR, and every uncertain cell is flagged in the Notes tab.</li>
-      <li>If a page has no clear table structure, I tell you before starting instead of guessing.</li>
-      <li>Handwritten text and poor-quality scans are quoted separately, after I see a page.</li>
-    </ul>
+    <h2>Para quem isso resolve um problema de verdade</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Distribuidora e indústria</h3>
+        <p>Catálogo de 100, 200, 500 páginas em PDF. O vendedor precisa achar o código do item em
+          segundos, no balcão ou no WhatsApp — não rolando 300 páginas.</p>
+      </div>
+      <div class="card">
+        <h3>Representante comercial</h3>
+        <p>Uma planilha no celular resolve orçamento na frente do cliente, sem depender de internet
+          nem de abrir o PDF inteiro.</p>
+      </div>
+      <div class="card">
+        <h3>E-commerce e cadastro</h3>
+        <p>Levar 2.000 itens de um PDF para a plataforma sem digitar à mão: a planilha é a base da
+          importação.</p>
+      </div>
+      <div class="card">
+        <h3>Tabela de preços</h3>
+        <p>Tabela que muda toda semana em PDF vira planilha atualizável, com histórico e comparação
+          entre versões.</p>
+      </div>
+    </div>
   </section>
 
   <section>
-    <h2>Sample</h2>
-    <p class="lead" style="font-size:16px">A file in the exact format you would receive —
-      fictional invoices, real structure: <a href="sample-delivery.xlsx">sample-delivery.xlsx</a></p>
-    <p class="note">The sample uses invented data. No client information is ever published.</p>
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><b>Você manda o PDF (ou só 1 página).</b> Se preferir, manda o link do catálogo que está no
+        seu site — eu vejo antes de responder.</li>
+      <li><b>Eu devolvo a primeira seção convertida, de graça.</b> Você confere contra o PDF e diz o
+        que precisa ajustar no formato.</li>
+      <li><b>Só então falamos de preço e prazo.</b> Aprovado, eu entrego o restante e você paga no
+        Pix. Sem entrada, sem sinal, sem assinatura.</li>
+    </ol>
   </section>
 
   <section>
-    <h2>Send your file</h2>
+    <h2>Perguntas que sempre fazem</h2>
+    <details><summary>Meu catálogo tem imagem no meio. Funciona?</summary>
+      <p>Funciona. Em PDF com camada de texto eu leio o texto exato, sem OCR. Em página digitalizada
+        (foto/scan), uso OCR e marco cada célula incerta na aba Notes — você decide o que conferir.</p></details>
+    <details><summary>Meus dados ficam sigilosos?</summary>
+      <p>Sim. O arquivo é usado só para o seu trabalho, não é publicado, não vai para portfólio e não é
+        compartilhado. Amostras que mostro publicamente usam dados inventados.</p></details>
+    <details><summary>Quanto tempo leva um catálogo de 300 páginas?</summary>
+      <p>Depende do layout. Faço por partes, na ordem que você quiser, começando pelas seções que você
+        mais usa. Prazo e preço ficam fechados antes de cada parte.</p></details>
+    <details><summary>E se eu não gostar?</summary>
+      <p>Você não paga. A primeira seção é entregue antes de qualquer cobrança — é justamente para você
+        decidir com o arquivo na mão.</p></details>
+    <details><summary>Você emite nota fiscal?</summary>
+      <p>Para pessoa jurídica, combinamos o formato do recibo/nota antes de começar. Para pessoa física,
+        recibo simples com os dados do serviço.</p></details>
+  </section>
+
+  <section id="amostra">
+    <h2>Amostra para baixar</h2>
+    <p class="lead" style="font-size:15px">Um arquivo no formato exato de entrega, com dados
+      inventados: <a href="sample-delivery.xlsx">sample-delivery.xlsx</a></p>
+    <p class="note">Nenhum dado de cliente é publicado. O que aparece nas amostras é fictício.</p>
+  </section>
+
+  <section class="en" lang="en">
+    <h2>English (for international buyers)</h2>
+    <p class="lead" style="font-size:15px">
+      I turn PDF catalogs, price lists and parts lists into a searchable Excel workbook — one row per
+      item, with the source page, a <b>Checks</b> tab (counts, duplicates, blanks) and a <b>Notes</b>
+      tab for anything ambiguous.<br><br>
+      <b>Starter section free, payment only after you approve it.</b> Packages from <b>$10</b>
+      (up to 3 text pages) to <b>$90</b> (up to 100 pages), delivered in 1–3 days. Above that,
+      $1.50 per text page, agreed in writing first.<br><br>
+      Send one page to <a href="mailto:ricksanchezsanchez779@gmail.com?subject=PDF%20to%20Excel%20-%20free%20test%20section">ricksanchezsanchez779@gmail.com</a>
+      and you get the converted sample back before any money is discussed.
+    </p>
+  </section>
+
+  <section>
+    <h2>Começar agora</h2>
     <p class="lead" style="font-size:16px">
-      Email a single page (or the whole PDF) to
-      <a href="mailto:ricksanchezsanchez779@gmail.com?subject=PDF%20to%20Excel%20-%20quote">ricksanchezsanchez779@gmail.com</a>
-      and tell me whether you want one sheet per page or a single sheet.
-      You get the converted sample back, then you decide.
+      Mande o PDF (ou o link do catálogo) para
+      <a href="mailto:ricksanchezsanchez779@gmail.com?subject=Quero%20a%20primeira%20secao%20grátis">ricksanchezsanchez779@gmail.com</a>
+      com uma linha dizendo o que você precisa achar mais rápido.
+      Em até 24 h você recebe a primeira seção convertida, sem pagar nada.
     </p>
   </section>
 
@@ -162,8 +236,9 @@
 
 <footer>
   <div class="wrap">
-    Data Studio — independent one-person studio. Payment through the platform you hire me on
-    (Freelancer, Fiverr or direct invoice). No advance payment, ever.
+    Data Studio — estúdio individual. Conversão de PDF para planilha, com conferência.
+    Pagamento só depois da aprovação · Pix no Brasil · dados do cliente nunca publicados.<br><br>
+    <span style="font-size:12px">Atualizado em dezembro de 2026.</span>
   </div>
 </footer>
 
