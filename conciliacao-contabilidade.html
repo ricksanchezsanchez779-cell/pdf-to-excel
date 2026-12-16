@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conciliação bancária para escritórios de contabilidade | Data Studio</title>
+<style>
+  :root{--bg:#0b1020;--card:#131a30;--ink:#eef2ff;--muted:#9aa6c8;--accent:#4ade80;--line:#243055}
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#0b1020,#0e1530 60%,#0b1020);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  .wrap{max-width:920px;margin:0 auto;padding:48px 20px 80px}
+  .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--muted)}
+  h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:18px 0 12px;letter-spacing:-.5px}
+  h1 span{color:var(--accent)}
+  .sub{color:var(--muted);font-size:18px;max-width:720px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:32px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:17px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .btn{display:inline-block;background:var(--accent);color:#052e16;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:10px;margin:6px 8px 6px 0}
+  .btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .price{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:18px 0 30px}
+  .price .card strong{font-size:30px;display:block;margin:6px 0}
+  ul{padding-left:20px;color:var(--muted)}
+  li{margin:4px 0}
+  .foot{margin-top:38px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+  .ok{color:var(--accent);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="tag">Para escritórios de contabilidade e BPO financeiro</span>
+  <h1>Conciliação <span>extrato × faturas</span> em minutos, não em planilhas.</h1>
+  <p class="sub">Envie o extrato bancário e as faturas/notas em CSV. O motor cruza cada lançamento, aponta o que bate, o que está incerto, o que está sem fatura e o que é fatura sem pagamento — e ainda rascunha o pedido de documentos para o cliente. Roda 100% no navegador: nenhum dado sai da sua máquina (LGPD).</p>
+
+  <div style="margin:26px 0 8px">
+    <a class="btn" href="conciliacao.html">Testar a demo agora</a>
+    <a class="btn alt" href="mailto:ricksanchezsanchez779@gmail.com?subject=Piloto%20de%20concilia%C3%A7%C3%A3o%20-%20quero%20testar&body=Ol%C3%A1%2C%20Cristiano.%20Quero%20o%20piloto%20de%20concilia%C3%A7%C3%A3o.%20Meu%20escrit%C3%B3rio%3A%20___%20%0AQuantos%20clientes%3A%20___%0ASistema%20atual%3A%20___">Quero o piloto</a>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h3>1. Classifica cada linha</h3><p>Conciliada (valor exato, data próxima e nome), incerta para revisão, sem fatura e fatura sem pagamento. Score transparente.</p></div>
+    <div class="card"><h3>2. Gera o pedido de documentos</h3><p>Rascunho pronto para cobrar do cliente as notas que faltam — sem copiar e colar.</p></div>
+    <div class="card"><h3>3. Exporta e replica</h3><p>Resultado em CSV, pronto para o sistema do escritório. O mesmo motor pode rodar para cada cliente do mês.</p></div>
+  </div>
+
+  <h2 style="margin:34px 0 4px">Piloto sem risco</h2>
+  <p class="sub" style="font-size:16px">Você manda um mês de extrato e faturas de um cliente (anonimizados ou fictícios). Eu devolvo a conciliação rodando em até 48 h. <span class="ok">Se não servir, você não paga nada.</span></p>
+
+  <div class="price">
+    <div class="card"><span class="tag">Piloto</span><strong>R$ 297</strong><p>1 cliente, 1 mês de dados, entrega em 48 h. Pago só após aprovação.</p></div>
+    <div class="card"><span class="tag">Recorrente</span><strong>R$ 397/mês</strong><p>Até 10 clientes do escritório conciliados todo mês. R$ 697/mês até 30 clientes.</p></div>
+    <div class="card"><span class="tag">White label</span><strong>Sua marca</strong><p>O escritório entrega o relatório com a própria identidade. Sem exclusividade e sem mensalidade mínima.</p></div>
+  </div>
+
+  <h2 style="margin:30px 0 6px">Perguntas que respondo antes</h2>
+  <ul>
+    <li><strong>Meus dados vão para algum servidor?</strong> Não. A demo e o piloto rodam no navegador; no piloto trabalho com arquivos CSV anonimizados ou fictícios.</li>
+    <li><strong>Preciso instalar algo?</strong> Não. Se quiser, eu também entrego o fluxo em n8n/Google Sheets para rodar todo mês.</li>
+    <li><strong>E se meu layout de extrato for diferente?</strong> Eu adapto o parser para o seu banco (Itaú, Bradesco, Inter, Nubank, Sicoob, Asaas etc.) na primeira rodada.</li>
+  </ul>
+
+  <div class="foot">Cristiano · Data Studio · ricksanchezsanchez779@gmail.com · Feito para escritórios que já conciliam no Excel e querem ganhar horas por mês.</div>
+</div>
+</body>
+</html>
