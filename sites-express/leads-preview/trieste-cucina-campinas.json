@@ -1,0 +1,94 @@
+{
+  "slug": "trieste-cucina-campinas",
+  "name": "Trieste cucina",
+  "brand_short": "TC",
+  "brand_html": "Trieste <em>cucina</em>",
+  "tagline": "cozinha italiana em Campinas",
+  "cta_short": "Reservar no WhatsApp",
+  "cta": "Reservar mesa no WhatsApp",
+  "wa_digits": "5519997608090",
+  "wa_msg": "Olá! Vi a página de vocês e quero reservar uma mesa.",
+  "eyebrow": "Cozinha italiana • Vila Maria, Campinas",
+  "h1": "Massa fresca e <em>cozinha italiana</em> em Campinas.",
+  "lead": "Cozinha italiana feita com calma: massa fresca, molhos da casa e aquele ambiente que pede uma mesa demorada. Nota 4,8 no Google com mais de 300 avaliações.",
+  "chips": [
+    "<b>Jantar e almoço</b>",
+    "R. Adelina Faria Taváres, 58",
+    "★ <b>4,8</b> no Google"
+  ],
+  "hero_img": "img/tr-pasta.jpg",
+  "rating": "4,8",
+  "reviews": "301",
+  "highlights_title": "Da nossa cozinha",
+  "highlights": [
+    {
+      "img": "img/tr-pasta.jpg",
+      "alt": "Massa fresca ao molho",
+      "title": "Massa fresca",
+      "desc": "Feita no dia, com molho da casa e queijo ralado na hora.",
+      "price": ""
+    },
+    {
+      "img": "img/tr-pizza.jpg",
+      "alt": "Pizza artesanal",
+      "title": "Pizzas da casa",
+      "desc": "Massa de fermentação lenta e ingredientes frescos.",
+      "price": ""
+    },
+    {
+      "img": "img/tr-hall.jpg",
+      "alt": "Salão do restaurante",
+      "title": "Para jantar com calma",
+      "desc": "Mesas acolhedoras, para casal, família ou amigos.",
+      "price": ""
+    }
+  ],
+  "about_eyebrow": "Cucina di casa",
+  "about_title": "Comida italiana<br>feita com calma.",
+  "about_1": "Na Trieste cucina, tudo começa no fogão: molhos que cozinham devagar, massa fresca e pratos italianos de verdade. Um restaurante de bairro na Vila Maria, em Campinas.",
+  "about_2": "São 4,8 de nota e mais de 300 avaliações no Google. Esta página traz o cardápio, o endereço e a reserva direto pelo WhatsApp.",
+  "stats": [
+    {"b": "4,8★", "span": "nota no Google"},
+    {"b": "300+", "span": "avaliações"},
+    {"b": "Italiana", "span": "cozinha de casa"}
+  ],
+  "about_img": "img/tr-hall.jpg",
+  "menu_title": "Massa, pizza e mais",
+  "menu_note": "Cardápio ilustrativo: na entrega eu coloco os itens e preços reais da Trieste cucina.",
+  "menu": [
+    {
+      "name": "Massas",
+      "items": [
+        {"name": "Fettuccine ao sugo", "desc": "Molho de tomate fresco e manjericão", "price": "R$ 46"},
+        {"name": "Nhoque da casa", "desc": "Ao molho da casa e parmesão", "price": "R$ 48"},
+        {"name": "Ravioli de queijo", "desc": "Manteiga e sálvia", "price": "R$ 52"}
+      ]
+    },
+    {
+      "name": "Pizzas e entrada",
+      "items": [
+        {"name": "Margherita", "desc": "Tomate, muçarela e manjericão", "price": "R$ 52"},
+        {"name": "Bruschetta", "desc": "Pão, tomate, alho e manjericão", "price": "R$ 24"},
+        {"name": "Calabresa", "desc": "Calabresa artesanal e cebola", "price": "R$ 56"}
+      ]
+    },
+    {
+      "name": "Vinhos e sobremesas",
+      "items": [
+        {"name": "Taça de vinho tinto", "desc": "Sugestão do dia", "price": "R$ 22"},
+        {"name": "Tiramisù", "desc": "Feito na casa", "price": "R$ 18"},
+        {"name": "Café espresso", "desc": "Italiano, curto", "price": "R$ 7"}
+      ]
+    }
+  ],
+  "hours": [
+    {"d": "Quarta a domingo", "h": "12h – 15h · 19h – 23h"},
+    {"d": "Segunda e terça", "h": "Fechado"}
+  ],
+  "hours_note": "Horários ilustrativos — me passe os horários reais do Google e eu atualizo em minutos.",
+  "addr1": "R. Adelina Faria Taváres, 58 – Vila Maria",
+  "addr2": "Campinas – SP • 13041-750",
+  "maps_note": "Na Vila Maria, com acesso fácil pela Av. Ruy Rodriguez.",
+  "maps_query": "R. Adelina Faria Taváres, 58, Campinas - SP",
+  "footer_line": "cozinha italiana em Campinas"
+}
