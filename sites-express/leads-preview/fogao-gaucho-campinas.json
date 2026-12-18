@@ -1,0 +1,95 @@
+{
+  "slug": "fogao-gaucho-campinas",
+  "name": "Fogão Gaúcho Restaurante",
+  "brand_short": "FG",
+  "brand_html": "Fogão <em>Gaúcho</em>",
+  "tagline": "churrasco e comida gaúcha em Campinas",
+  "cta_short": "Reservar no WhatsApp",
+  "cta": "Reservar mesa no WhatsApp",
+  "wa_digits": "551932911462",
+  "wa_msg": "Olá! Vi a página de vocês e quero reservar uma mesa.",
+  "eyebrow": "Churrasco • Jardim Nossa Sra. Auxiliadora",
+  "h1": "Churrasco de verdade,<br><em>na brasa</em>, em Campinas.",
+  "lead": "Carnes na brasa, costela no ponto e o tempero gaúcho que o pessoal de Campinas já conhece. Nota 4,8 no Google com mais de 1.500 avaliações.",
+  "chips": [
+    "<b>Almoço e jantar</b>",
+    "Av. Machado de Assis, 329",
+    "★ <b>4,8</b> no Google"
+  ],
+  "hero_img": "img/fg-hero.jpg",
+  "rating": "4,8",
+  "reviews": "1.504",
+  "highlights_title": "O que pedir na primeira vez",
+  "highlights": [
+    {
+      "img": "img/fg-meat.jpg",
+      "alt": "Costela na brasa",
+      "title": "Costela na brasa",
+      "desc": "Assada lentamente, macia por dentro e dourada por fora.",
+      "price": "porção"
+    },
+    {
+      "img": "img/fg-plate.jpg",
+      "alt": "Prato de churrasco com acompanhamentos",
+      "title": "Mix de churrasco",
+      "desc": "Cortes variados com farofa, vinagrete e pão de alho.",
+      "price": "para 2"
+    },
+    {
+      "img": "img/fg-grill.jpg",
+      "alt": "Carne na grelha",
+      "title": "Na grelha, na hora",
+      "desc": "Cada pedido sai da grelha direto para a sua mesa.",
+      "price": "executivo"
+    }
+  ],
+  "about_eyebrow": "Tradição gaúcha em Campinas",
+  "about_title": "O churrasco como<br>se faz no Sul.",
+  "about_1": "No Fogão Gaúcho, a carne é o centro da mesa: cortes na brasa, ponto no capricho e acompanhamentos caseiros. Um lugar para almoço em família, jantar com amigos ou aquele domingo sem pressa.",
+  "about_2": "São 4,8 de nota e mais de 1.500 avaliações no Google. Esta página leva o cardápio, os horários e a reserva pelo WhatsApp para o celular do cliente.",
+  "stats": [
+    {"b": "4,8★", "span": "nota no Google"},
+    {"b": "1.500+", "span": "avaliações"},
+    {"b": "Brasa", "span": "churrasco de verdade"}
+  ],
+  "about_img": "img/fg-board.jpg",
+  "menu_title": "Do almoço ao jantar",
+  "menu_note": "Cardápio ilustrativo: na entrega eu coloco os itens e preços reais do Fogão Gaúcho.",
+  "menu": [
+    {
+      "name": "Churrasco",
+      "items": [
+        {"name": "Costela na brasa", "desc": "Assada lentamente, com farofa e vinagrete", "price": "R$ 89"},
+        {"name": "Picanha na chapa", "desc": "Serve 2, com acompanhamentos", "price": "R$ 129"},
+        {"name": "Espeto misto", "desc": "Carne, frango e linguiça", "price": "R$ 45"}
+      ]
+    },
+    {
+      "name": "Pratos",
+      "items": [
+        {"name": "Executivo do dia", "desc": "Carne, arroz, feijão, salada e acompanhamento", "price": "R$ 32"},
+        {"name": "Galeto com polenta", "desc": "Meio galeto assado", "price": "R$ 39"},
+        {"name": "Feijão tropeiro", "desc": "Porção generosa", "price": "R$ 28"}
+      ]
+    },
+    {
+      "name": "Bebidas",
+      "items": [
+        {"name": "Chope gelado", "desc": "300ml", "price": "R$ 12"},
+        {"name": "Refrigerante", "desc": "Garrafa 600ml", "price": "R$ 10"},
+        {"name": "Caipirinha", "desc": "Com cachaça artesanal", "price": "R$ 18"}
+      ]
+    }
+  ],
+  "hours": [
+    {"d": "Segunda a quinta", "h": "11h – 23h"},
+    {"d": "Sexta e sábado", "h": "11h – 00h"},
+    {"d": "Domingo", "h": "11h – 22h"}
+  ],
+  "hours_note": "Horários ilustrativos — me passe os horários reais do Google e eu atualizo em minutos.",
+  "addr1": "Av. Machado de Assis, 329 – Jd. Nossa Sra. Auxiliadora",
+  "addr2": "Campinas – SP • 13075-480",
+  "maps_note": "Fácil acesso pela Av. Machado de Assis, com estacionamento na região.",
+  "maps_query": "Av. Machado de Assis, 329, Campinas - SP",
+  "footer_line": "churrasco e comida gaúcha"
+}
