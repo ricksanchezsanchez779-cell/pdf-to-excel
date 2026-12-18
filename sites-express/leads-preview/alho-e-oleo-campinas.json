@@ -1,0 +1,94 @@
+{
+  "slug": "alho-e-oleo-campinas",
+  "name": "Restaurante Alho e Óleo",
+  "brand_short": "AO",
+  "brand_html": "Alho e <em>Óleo</em>",
+  "tagline": "comida caseira self-service no Jardim Eulina",
+  "cta_short": "Ver o almoço no WhatsApp",
+  "cta": "Falar no WhatsApp",
+  "wa_digits": "5519994228661",
+  "wa_msg": "Olá! Vi a página de vocês e quero saber o cardápio de hoje.",
+  "eyebrow": "Comida caseira • Self-service • Jardim Eulina",
+  "h1": "Almoço caseiro,<br><em>feito na hora</em> e do seu jeito.",
+  "lead": "Self-service completo no Jardim Eulina: arroz, feijão, carnes, saladas e prato do dia. Comida de verdade, por quilo, para o almoço do trabalho ou em família — R$ 20–40 por pessoa.",
+  "chips": [
+    "<b>Self-service</b> • aberto no almoço",
+    "Av. Mal. Rondon, 2256",
+    "★ <b>4,5</b> no Google"
+  ],
+  "hero_img": "img/ao-buffet.jpg",
+  "rating": "4,5",
+  "reviews": "505",
+  "highlights_title": "O que tem no balcão",
+  "highlights": [
+    {
+      "img": "img/ao-tray.jpg",
+      "alt": "Bandeja com comida caseira",
+      "title": "Buffet completo",
+      "desc": "Arroz, feijão, carnes, massas e saladas — você monta o prato do seu jeito.",
+      "price": "por quilo"
+    },
+    {
+      "img": "img/ao-food.jpg",
+      "alt": "Comida caseira feita na hora",
+      "title": "Feito na hora",
+      "desc": "Prato do dia e carnes frescas repostas ao longo do almoço.",
+      "price": "R$ 20–40/pessoa"
+    },
+    {
+      "img": "img/ao-plate.jpg",
+      "alt": "Prato de almoço com acompanhamento",
+      "title": "Para todos",
+      "desc": "Opções leves de salada e grelhados para quem quer comer bem no dia a dia.",
+      "price": "self-service"
+    }
+  ],
+  "about_eyebrow": "Comida de verdade no Jardim Eulina",
+  "about_title": "O almoço que você<br>não precisa cozinhar.",
+  "about_1": "O Alho e Óleo é um restaurante self-service da Av. Mal. Rondon: você escolhe, monta o prato e almoça bem sem esperar muito. Comida caseira, temperada na hora e com a variedade que o dia a dia pede.",
+  "about_2": "Nota 4,5 no Google com mais de 500 avaliações. Aqui, o site traz o endereço, o horário e um botão direto para o WhatsApp — para saber o prato do dia ou os pratos para levar.",
+  "stats": [
+    {"b": "4,5★", "span": "nota no Google"},
+    {"b": "500+", "span": "avaliações"},
+    {"b": "R$ 20–40", "span": "por pessoa"}
+  ],
+  "about_img": "img/ao-kitchen.jpg",
+  "menu_title": "Buffet e prato do dia",
+  "menu_note": "Cardápio ilustrativo: na entrega eu coloco os itens e preços reais do Alho e Óleo.",
+  "menu": [
+    {
+      "name": "Self-service",
+      "items": [
+        {"name": "Buffet completo", "desc": "Arroz, feijão, carnes, massas, saladas e acompanhamentos", "price": "R$ 62,90/kg"},
+        {"name": "Prato pronto", "desc": "Arroz, feijão, bife acebolado e salada", "price": "R$ 24,00"},
+        {"name": "PF regional", "desc": "Arroz, feijão, frango assado e acompanhamentos", "price": "R$ 28,00"}
+      ]
+    },
+    {
+      "name": "Na hora",
+      "items": [
+        {"name": "Grelhados", "desc": "Frango e carne grelhados na chapa", "price": "R$ 32,00"},
+        {"name": "Feijoada da casa", "desc": "Porção individual com acompanhamentos", "price": "R$ 29,90"},
+        {"name": "Marmitex", "desc": "Arroz, feijão, carne e salada para levar", "price": "R$ 22,00"}
+      ]
+    },
+    {
+      "name": "Bebidas e sobremesas",
+      "items": [
+        {"name": "Suco natural", "desc": "Copo 300ml, feito na hora", "price": "R$ 8,00"},
+        {"name": "Refrigerante lata", "desc": "Cola, guaraná ou sprite", "price": "R$ 7,00"},
+        {"name": "Pudim da casa", "desc": "Fatia generosa", "price": "R$ 8,00"}
+      ]
+    }
+  ],
+  "hours": [
+    {"d": "Segunda a sexta", "h": "11h – 14h30"},
+    {"d": "Sábado e domingo", "h": "Fechado"}
+  ],
+  "hours_note": "Horários ilustrativos — o Google indica que abre às 11h de segunda; confirmo os reais na entrega.",
+  "addr1": "Av. Mal. Rondon, 2256 – Jardim Eulina",
+  "addr2": "Campinas – SP • 13070-172",
+  "maps_note": "Fácil acesso pela Av. Mal. Rondon, com opção de drive-through e retirada.",
+  "maps_query": "Av. Mal. Rondon, 2256, Campinas - SP",
+  "footer_line": "comida caseira self-service"
+}

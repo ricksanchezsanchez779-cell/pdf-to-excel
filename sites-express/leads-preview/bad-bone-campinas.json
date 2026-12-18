@@ -1,0 +1,95 @@
+{
+  "slug": "bad-bone-campinas",
+  "name": "Bad Bone Bar e Restaurante",
+  "brand_short": "BB",
+  "brand_html": "Bad Bone <em>Bar</em>",
+  "tagline": "hambúrguer artesanal, porções e bar no Taquaral",
+  "cta_short": "Reservar no WhatsApp",
+  "cta": "Reservar mesa no WhatsApp",
+  "wa_digits": "5519971320301",
+  "wa_msg": "Olá! Vi a página de vocês e quero reservar uma mesa.",
+  "eyebrow": "Bar e restaurante • Taquaral, Campinas",
+  "h1": "Hambúrguer na brasa,<br><em>porções generosas</em> e bar no Taquaral.",
+  "lead": "O Bad Bone é ponto de encontro no Taquaral: hambúrgueres artesanais, porções para dividir e aquele clima de bar que o pessoal de Campinas já conhece. São 4,8 de nota e mais de 8.500 avaliações no Google.",
+  "chips": [
+    "<b>Abre hoje</b> • a partir das 18h",
+    "Av. Dr. Heitor Penteado, 981",
+    "★ <b>4,8</b> no Google"
+  ],
+  "hero_img": "img/bb-hero.jpg",
+  "rating": "4,8",
+  "reviews": "8.506",
+  "highlights_title": "O que pedir na primeira vez",
+  "highlights": [
+    {
+      "img": "img/bb-bacon.jpg",
+      "alt": "Hambúrguer artesanal com bacon e fritas",
+      "title": "Hambúrguer artesanal",
+      "desc": "Blend na brasa, queijo derretido e pão macio. O carro-chefe da casa.",
+      "price": "a partir de R$ 34"
+    },
+    {
+      "img": "img/bb-fries.jpg",
+      "alt": "Porção de fritas crocantes",
+      "title": "Porções para dividir",
+      "desc": "Fritas crocantes e petiscos para a mesa toda — combina com o happy hour.",
+      "price": "a partir de R$ 24"
+    },
+    {
+      "img": "img/bb-burger.jpg",
+      "alt": "Hambúrguer com queijo e salada",
+      "title": "Combos e bebidas",
+      "desc": "Monte o combo com hambúrguer, fritas e bebida gelada.",
+      "price": "a partir de R$ 49"
+    }
+  ],
+  "about_eyebrow": "O ponto de encontro do Taquaral",
+  "about_title": "Bar de bairro,<br>com comida de verdade.",
+  "about_1": "No coração do Taquaral, o Bad Bone junta o clima de bar descontraído com hambúrguer artesanal e porções feitas na hora. Um lugar para ir com os amigos, assistir ao jogo ou comemorar o aniversário.",
+  "about_2": "A nota 4,8 no Google, com mais de 8.500 avaliações, não é por acaso: é atendimento próximo e prato bem feito. Esta página leva o cardápio, a localização e a reserva pelo WhatsApp para o celular do cliente.",
+  "stats": [
+    {"b": "4,8★", "span": "nota no Google"},
+    {"b": "8.500+", "span": "avaliações"},
+    {"b": "Taquaral", "span": "Campinas – SP"}
+  ],
+  "about_img": "img/bb-bar.jpg",
+  "menu_title": "Do happy hour ao jantar",
+  "menu_note": "Cardápio ilustrativo: na entrega eu coloco os itens, preços e fotos reais do Bad Bone.",
+  "menu": [
+    {
+      "name": "Hambúrgueres",
+      "items": [
+        {"name": "Bad Bone Clássico", "desc": "Blend 180g, cheddar, alface, tomate e molho da casa", "price": "R$ 36"},
+        {"name": "X-Bacon", "desc": "Blend 180g, cheddar, bacon crocante e maionese defumada", "price": "R$ 39"},
+        {"name": "X-Veg", "desc": "Hambúrguer de grão-de-bico, queijo e salada", "price": "R$ 34"}
+      ]
+    },
+    {
+      "name": "Porções",
+      "items": [
+        {"name": "Fritas da casa", "desc": "Batata frita crocante com sal e páprica — serve 2", "price": "R$ 26"},
+        {"name": "Fritas cheddar e bacon", "desc": "Fritas cobertas com cheddar cremoso e bacon", "price": "R$ 36"},
+        {"name": "Frango a passarinho", "desc": "500g, com alho e limão", "price": "R$ 42"}
+      ]
+    },
+    {
+      "name": "Bebidas",
+      "items": [
+        {"name": "Chope gelado", "desc": "300ml, tirado na hora", "price": "R$ 12"},
+        {"name": "Refrigerante lata", "desc": "Cola, guaraná ou sprite", "price": "R$ 8"},
+        {"name": "Suco de laranja", "desc": "400ml, feito na hora", "price": "R$ 12"}
+      ]
+    }
+  ],
+  "hours": [
+    {"d": "Terça a quinta", "h": "18h – 00h"},
+    {"d": "Sexta e sábado", "h": "18h – 02h"},
+    {"d": "Domingo", "h": "18h – 00h"}
+  ],
+  "hours_note": "Horários ilustrativos — me passe os horários reais do Google e eu atualizo em minutos.",
+  "addr1": "Av. Dr. Heitor Penteado, 981 – Taquaral",
+  "addr2": "Campinas – SP • 13075-460",
+  "maps_note": "No Taquaral, com estacionamento na rua e acesso fácil pela Av. Dr. Heitor Penteado.",
+  "maps_query": "Av. Dr. Heitor Penteado, 981, Campinas - SP",
+  "footer_line": "hambúrguer artesanal e bar no Taquaral"
+}

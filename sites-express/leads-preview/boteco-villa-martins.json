@@ -1,0 +1,94 @@
+{
+  "slug": "boteco-villa-martins",
+  "name": "Boteco Villa Martins",
+  "brand_short": "BV",
+  "brand_html": "Boteco <em>Villa Martins</em>",
+  "tagline": "almoço caseiro e marmitex em Campinas",
+  "cta_short": "Pedir marmitex no WhatsApp",
+  "cta": "Pedir almoço ou marmitex",
+  "wa_digits": "551932430339",
+  "wa_msg": "Olá! Quero fazer um pedido de almoço/marmitex.",
+  "eyebrow": "Almoço caseiro • Marmitex • Vila Proost de Souza",
+  "h1": "Almoço caseiro e <em>marmitex</em> prontinho para levar.",
+  "lead": "Comida feita na hora no Boteco Villa Martins: almoço no salão ou marmitex completo para pegar e levar. É só chamar no WhatsApp e combinar a hora.",
+  "chips": [
+    "<b>Aberto hoje</b> • fecha às 17h",
+    "R. Pompílio Morandi, 6",
+    "★ <b>4,6</b> no Google"
+  ],
+  "hero_img": "img/bv-table.jpg",
+  "rating": "4,6",
+  "reviews": "426",
+  "highlights_title": "Os favoritos do dia",
+  "highlights": [
+    {
+      "img": "img/bv-table.jpg",
+      "alt": "Prato de almoço caseiro",
+      "title": "Almoço caseiro",
+      "desc": "Arroz, feijão, carne e aquela salada fresquinha. Serve no salão ou para levar.",
+      "price": "R$ 22"
+    },
+    {
+      "img": "img/ao-tray.jpg",
+      "alt": "Marmitex completa",
+      "title": "Marmitex completa",
+      "desc": "Marmita bem servida com arroz, feijão, prato do dia e acompanhamento.",
+      "price": "R$ 20"
+    },
+    {
+      "img": "img/ao-plate.jpg",
+      "alt": "Prato do dia",
+      "title": "Prato do dia",
+      "desc": "Um cardápio diferente a cada dia da semana, feito na hora.",
+      "price": "a partir de R$ 24"
+    }
+  ],
+  "about_eyebrow": "Tempero de casa",
+  "about_title": "Comida de verdade,<br>sem complicação.",
+  "about_1": "O Boteco Villa Martins é o lugar de quem quer almoçar bem em Campinas sem gastar muito. Comida caseira, porção honesta e aquele tempero de casa de vó.",
+  "about_2": "Nota 4,6 no Google com mais de 400 avaliações. Agora o cardápio do dia, o endereço e o pedido de marmitex ficam em um só lugar: no site, com botão direto para o WhatsApp.",
+  "stats": [
+    {"b": "4,6★", "span": "nota no Google"},
+    {"b": "400+", "span": "avaliações"},
+    {"b": "R$ 20–40", "span": "por pessoa"}
+  ],
+  "about_img": "img/bv-hall.jpg",
+  "menu_title": "Almoço e marmitex",
+  "menu_note": "Cardápio ilustrativo: na entrega eu coloco os itens e preços reais do Boteco Villa Martins.",
+  "menu": [
+    {
+      "name": "Almoço no salão",
+      "items": [
+        {"name": "Prato do dia", "desc": "Arroz, feijão, carne do dia, acompanhamento e salada", "price": "R$ 24,00"},
+        {"name": "PF completo", "desc": "Arroz, feijão, frango assado, farofa e salada", "price": "R$ 28,00"},
+        {"name": "Feijoada", "desc": "Aos sábados — serve 1 com acompanhamentos", "price": "R$ 32,00"}
+      ]
+    },
+    {
+      "name": "Marmitex",
+      "items": [
+        {"name": "Marmitex P", "desc": "Arroz, feijão, carne e acompanhamento", "price": "R$ 20,00"},
+        {"name": "Marmitex G", "desc": "Arroz, feijão, duas carnes, acompanhamento e salada", "price": "R$ 26,00"},
+        {"name": "Marmitex fitness", "desc": "Arroz integral, frango grelhado e legumes", "price": "R$ 24,00"}
+      ]
+    },
+    {
+      "name": "Bebidas e sobremesas",
+      "items": [
+        {"name": "Suco natural", "desc": "300ml, feito na hora", "price": "R$ 8,00"},
+        {"name": "Refrigerante lata", "desc": "Cola, guaraná ou sprite", "price": "R$ 7,00"},
+        {"name": "Doce do dia", "desc": "Pudim ou sobremesa caseira", "price": "R$ 8,00"}
+      ]
+    }
+  ],
+  "hours": [
+    {"d": "Segunda a sábado", "h": "11h – 17h"},
+    {"d": "Domingo", "h": "Fechado"}
+  ],
+  "hours_note": "Horários ilustrativos — o Google indica que fecha às 17h; confirmo os reais na entrega.",
+  "addr1": "R. Pompílio Morandi, 6 – Vila Proost de Souza",
+  "addr2": "Campinas – SP • 13033-710",
+  "maps_note": "Na Vila Proost de Souza, com opção de retirada e entrega.",
+  "maps_query": "R. Pompílio Morandi, 6, Campinas - SP",
+  "footer_line": "almoço caseiro e marmitex"
+}
